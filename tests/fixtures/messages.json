@@ -1,0 +1,44 @@
+[
+  {
+    "name": "spaces/abc/messages/m1",
+    "sender": { "name": "users/alice", "type": "HUMAN" },
+    "createTime": "2026-04-20T09:00:00Z",
+    "text": "Hello team",
+    "thread": { "name": "spaces/abc/threads/t1" }
+  },
+  {
+    "name": "spaces/abc/messages/m2",
+    "sender": { "name": "users/bob", "type": "HUMAN" },
+    "createTime": "2026-04-20T09:05:00Z",
+    "text": "Hi @Alice, see attached",
+    "annotations": [
+      {
+        "type": "USER_MENTION",
+        "startIndex": 3,
+        "length": 6,
+        "userMention": { "user": { "name": "users/alice", "displayName": "Alice" }, "type": "MENTION" }
+      }
+    ],
+    "thread": { "name": "spaces/abc/threads/t1" },
+    "attachment": [
+      { "contentName": "report.pdf", "driveDataRef": { "driveFileId": "file123" } }
+    ],
+    "emojiReactionSummaries": [
+      { "emoji": { "unicode": "👍" }, "reactionCount": 2 }
+    ]
+  },
+  {
+    "name": "spaces/abc/messages/m3",
+    "sender": { "name": "users/alice", "type": "HUMAN" },
+    "createTime": "2026-04-20T09:10:00Z",
+    "thread": { "name": "spaces/abc/threads/t2" },
+    "deletionMetadata": { "deletionType": "CREATOR" }
+  },
+  {
+    "name": "spaces/abc/messages/m4",
+    "sender": { "name": "users/bot", "type": "BOT" },
+    "createTime": "2026-04-20T09:15:00Z",
+    "text": "Build succeeded",
+    "thread": { "name": "spaces/abc/threads/t3" }
+  }
+]

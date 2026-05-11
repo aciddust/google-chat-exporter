@@ -1,0 +1,40 @@
+# Secrets — NEVER commit
+.env
+.env.*
+!.env.example
+client_secret*.json
+token.json
+*.pem
+*.key
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build / cache
+dist/
+build/
+.tsbuildinfo
+*.tsbuildinfo
+
+# Test
+coverage/
+.nyc_output/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Tool output (default export location)
+google-chat-export/
+
+# Claude
+.claude

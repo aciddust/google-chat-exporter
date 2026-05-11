@@ -1,0 +1,8 @@
+{
+  "name": "google-chat-exporter",
+  "version": "0.1.0",
+  "description": "Export Google Chat rooms to JSON + Markdown with attachments",
+  "author": {
+    "name": "d3fau1t"
+  }
+}

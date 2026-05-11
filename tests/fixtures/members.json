@@ -1,0 +1,15 @@
+[
+  {
+    "name": "spaces/abc/members/users.alice",
+    "member": { "name": "users/alice", "displayName": "Alice", "type": "HUMAN" },
+    "role": "ROLE_MEMBER"
+  },
+  {
+    "name": "spaces/abc/members/users.bob",
+    "member": { "name": "users/bob", "displayName": "Bob", "type": "HUMAN" }
+  },
+  {
+    "name": "spaces/abc/members/apps.bot",
+    "member": { "name": "users/bot", "displayName": "Helper Bot", "type": "BOT" }
+  }
+]
